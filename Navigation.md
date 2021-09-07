@@ -20,7 +20,7 @@ The global planner has chnaged to `move_base_flex` [move_base_flex](http://wiki.
 </launch>
 ```
 
-The node move_base_legacy_relay is needed since it provides backward compatibility with `move_base` and the local planer is specified in `linnorobot/param/navigation/move_base_mbf.yaml`
+The node `move_base_legacy_relay` is needed since it provides backward compatibility with `move_base` and the local planer is specified in `linnorobot/param/navigation/move_base_mbf.yaml`
 
 ```
 planners:
