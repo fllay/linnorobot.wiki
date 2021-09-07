@@ -19,6 +19,7 @@ The global planner has chnaged to `move_base_flex` [move_base_flex](http://wiki.
   <node name="move_base_legacy_relay" pkg="agv_interface" type="mbf_relay.py"/>
 </launch>
 ```
+To install move_base_flex, `sudo apt install ros-melodic-mbf-costmap-nav`
 
 The node `move_base_legacy_relay` is needed since it provides backward compatibility with `move_base` and the local planer is specified in `linnorobot/param/navigation/move_base_mbf.yaml`
 
@@ -57,7 +58,7 @@ Now, it is using `teb_local_planner/TebLocalPlannerROS` [TebLocalPlanner](http:/
 
 ## Local planner
 
-The configuration for `teb_local_planner/TebLocalPlannerROS`  is in 
+`Teb local planner`  can be installed by `sudo apt install ros-melodic-teb-local-planner`.  The configuration for `teb_local_planner/TebLocalPlannerROS`  is in 
 
 `linnorobot/param/navigation/teb_local_planner_params.yaml`. 
 ```
