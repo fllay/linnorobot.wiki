@@ -181,7 +181,9 @@ TebLocalPlannerROS:
 It seems that we can now set maximum velocity from here.
 
 
+## Move base flex
 
+https://uos.github.io/mbf_docs/tutorials/beginner/path_planning/
 
 
 
