@@ -326,7 +326,7 @@ TebLocalPlannerROS:
  oscillation_recovery_min_duration: 10
  oscillation_filter_duration: 10
 ```
-
+[Tuning guide](https://mowito-navstack.readthedocs.io/en/latest/step_5c.html)
 It seems that we can now set maximum velocity from here.
 
 
